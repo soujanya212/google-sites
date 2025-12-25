@@ -1,0 +1,77 @@
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f6f7fb;
+  padding: 40px;
+}
+
+.title {
+  text-align: center;
+  color: #3b82f6;
+  margin-bottom: 30px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  padding: 20px;
+  color: white;
+  text-align: center;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* COLORS */
+.html { background: #f97316; }
+.css { background: #1d4ed8; }
+.js { background: #fde047; color:#000; }
+.react { background: #67e8f9; color:#000; }
+.node { background: #65a30d; }
+.express { background: #000; }
+.mysql { background: #0ea5a4; }
+.mongo { background: #22c55e; }
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  max-width: 400px;
+  text-align: center;
+  animation: fade 0.4s;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@keyframes fade {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
